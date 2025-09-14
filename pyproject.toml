@@ -1,0 +1,13 @@
+[project]
+name = "nizomiy-lms"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+psycopg2-binary= "2.9.9"
+
+dependencies = [
+  "alembic",
+  "psycopg2-binary",
+]
+
